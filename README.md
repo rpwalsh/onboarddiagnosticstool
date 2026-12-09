@@ -6,9 +6,9 @@ Onboard Diagnostics Tool is a proprietary browser-based OBD2 scanner built with 
 
 ## Rights Notice
 
-Copyright (c) 2026 Sarah M Walsh. All rights reserved.
+Copyright (c) 2026 Ryan P. Walsh. All rights reserved.
 
-This repository is published for public viewing and professional reference only. No license is granted to use, copy, modify, distribute, deploy, or create derivative works from this software without prior written permission from Sarah M Walsh. This codebase is proprietary commercial software and is not open source. See LICENSE.md.
+This repository is published for public viewing and professional reference only. No license is granted to use, copy, modify, distribute, deploy, or create derivative works from this software without prior written permission from Ryan P. Walsh. This codebase is proprietary commercial software and is not open source. See LICENSE.md.
 
 ## Includes
 
@@ -36,3 +36,5 @@ npm run build
 ```bash
 npm run dev
 ```
+
+[![Ryan P. Walsh](.github/ryan-p-walsh.svg)](https://github.com/rpwalsh)
